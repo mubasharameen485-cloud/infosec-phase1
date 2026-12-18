@@ -1,2 +1,2 @@
 # infosec-phase1
-in this
+in this i practice the
