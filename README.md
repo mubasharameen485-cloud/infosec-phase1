@@ -1,2 +1,2 @@
 # infosec-phase1
-in this i practice the info
+in this i practice the info sec
